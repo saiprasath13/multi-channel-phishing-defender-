@@ -1,0 +1,32 @@
+{
+  "dataset": "UCI SMS Spam Collection",
+  "dataset_doi": "10.24432/C5CC84",
+  "dataset_rows": 5572,
+  "class_counts": {
+    "ham": 4825,
+    "spam": 747
+  },
+  "train_rows": 4457,
+  "test_rows": 1115,
+  "random_state": 42,
+  "model": "Word + character TF-IDF with balanced logistic regression",
+  "target": "ham/spam (spam likelihood, not a calibrated phishing probability)",
+  "accuracy": 0.9910313901345291,
+  "precision_spam": 0.986013986013986,
+  "recall_spam": 0.9463087248322147,
+  "f1_spam": 0.9657534246575342,
+  "confusion_matrix_labels": [
+    "ham",
+    "spam"
+  ],
+  "confusion_matrix": [
+    [
+      964,
+      2
+    ],
+    [
+      8,
+      141
+    ]
+  ]
+}

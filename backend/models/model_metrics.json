@@ -1,0 +1,48 @@
+{
+  "dataset_rows_after_cleaning": 95909,
+  "train_rows": 76727,
+  "test_rows": 19182,
+  "label_convention": "1=phishing, 0=legitimate",
+  "accuracy": 0.9189344176832447,
+  "precision_phishing": 0.9441062534587714,
+  "recall_phishing": 0.8903966597077244,
+  "f1_phishing": 0.9164652162234757,
+  "confusion_matrix_labels_0_legit_1_phishing": [
+    [
+      9097,
+      505
+    ],
+    [
+      1050,
+      8530
+    ]
+  ],
+  "classification_report": {
+    "legitimate": {
+      "precision": 0.8965211392529812,
+      "recall": 0.9474067902520308,
+      "f1-score": 0.9212618360423313,
+      "support": 9602.0
+    },
+    "phishing": {
+      "precision": 0.9441062534587714,
+      "recall": 0.8903966597077244,
+      "f1-score": 0.9164652162234757,
+      "support": 9580.0
+    },
+    "accuracy": 0.9189344176832447,
+    "macro avg": {
+      "precision": 0.9203136963558762,
+      "recall": 0.9189017249798777,
+      "f1-score": 0.9188635261329035,
+      "support": 19182.0
+    },
+    "weighted avg": {
+      "precision": 0.9202864084684681,
+      "recall": 0.9189344176832447,
+      "f1-score": 0.9188662767750684,
+      "support": 19182.0
+    }
+  },
+  "roc_auc": 0.972963770160966
+}
