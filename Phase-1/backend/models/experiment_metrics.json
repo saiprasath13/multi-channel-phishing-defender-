@@ -1,0 +1,44 @@
+{
+  "model": "Character TF-IDF + URL Structural Features + Logistic Regression",
+  "dataset_rows": 95909,
+  "train_rows": 77197,
+  "test_rows": 18712,
+  "unique_hosts": 47266,
+  "accuracy": 0.9207994869602394,
+  "precision_phishing": 0.9785932721712538,
+  "recall_phishing": 0.8698278465720326,
+  "f1_phishing": 0.9210105532459226,
+  "roc_auc": 0.990503522478611,
+  "true_negatives": 8590,
+  "false_positives": 189,
+  "false_negatives": 1293,
+  "true_positives": 8640,
+  "false_positive_rate": 0.021528647909784714,
+  "classification_report": {
+    "legitimate": {
+      "precision": 0.869169280582819,
+      "recall": 0.9784713520902153,
+      "f1-score": 0.9205872896795627,
+      "support": 8779.0
+    },
+    "phishing": {
+      "precision": 0.9785932721712538,
+      "recall": 0.8698278465720326,
+      "f1-score": 0.9210105532459226,
+      "support": 9933.0
+    },
+    "accuracy": 0.9207994869602394,
+    "macro avg": {
+      "precision": 0.9238812763770363,
+      "recall": 0.924149599331124,
+      "f1-score": 0.9207989214627427,
+      "support": 18712.0
+    },
+    "weighted avg": {
+      "precision": 0.9272554556815749,
+      "recall": 0.9207994869602394,
+      "f1-score": 0.9208119731449674,
+      "support": 18712.0
+    }
+  }
+}

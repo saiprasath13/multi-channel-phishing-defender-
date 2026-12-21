@@ -1,0 +1,53 @@
+﻿
+{
+  "manifest_version": 3,
+  "name": "Multi-Channel Phishing Detection",
+  "version": "1.3.0",
+  "description": "AI-powered multi-channel phishing detection and prevention for WhatsApp, Telegram and Gmail Web.",
+
+  "host_permissions": [
+    "https://web.whatsapp.com/*",
+    "https://web.telegram.org/*",
+    "https://mail.google.com/*",
+    "http://127.0.0.1:8000/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://web.whatsapp.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://web.telegram.org/*"
+      ],
+      "js": [
+        "telegram.js"
+      ],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://mail.google.com/*"
+      ],
+      "js": [
+        "gmail.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+
+  "action": {
+    "default_title": "Multi-Channel Phishing Detection",
+    "default_popup": "popup.html"
+  }
+}
